@@ -23,7 +23,7 @@ imagen renderizada como la única fuente de verdad.
 | --- | --- | --- |
 | **FractalCreator** | C++17 + GLSL | Creación y deformación interactiva en GPU. |
 | **Nexo** | Rust | Validación y transporte de definiciones y resultados. |
-| **FractalExplorer** | Julia | Reproducción, exploración y análisis matemático. |
+| **FractalExplorer** | Python 3.10+ | Reproducción, exploración y análisis matemático. |
 
 El proyecto se encuentra en desarrollo activo. Este repositorio es un
 **escaparate técnico**: contiene documentación pública y material visual, pero

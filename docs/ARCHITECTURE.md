@@ -6,7 +6,7 @@ algorithms or implementation details.
 ```mermaid
 flowchart LR
     FC[FractalCreator\nC++17 + GLSL] -->|Fractal definition| NX[Nexo\nRust]
-    NX -->|Validated definition| FE[FractalExplorer\nJulia]
+    NX -->|Validated definition| FE[FractalExplorer\nPython 3.10+]
     FE -->|Analysis and results| NX
     NX -->|Results| FC
 ```
