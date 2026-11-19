@@ -3,8 +3,13 @@
 **Experimental environment for creating, transporting, and exploring fractal
 structures in real time.**
 
+Developed by Daniel Cuervo, through his [CORVO technology workshop](https://corvo01.com/).
+
 [UNION en CORVO (ES)](https://corvo01.com/es/proyectos/union/) ·
 [UNION on CORVO (EN)](https://corvo01.com/en/work/union/)
+
+[Cómo funciona UNION](https://corvo01.com/es/proyectos/union/#union-architecture) ·
+[How UNION works](https://corvo01.com/en/work/union/#union-architecture)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/57c2e177-81f2-4448-9508-6cdc842f2171" alt="UNION fractal editor in motion" width="800" />
