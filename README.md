@@ -3,7 +3,7 @@
 **Experimental environment for creating, transporting, and exploring fractal
 structures in real time.**
 
-Developed by Daniel Cuervo, through his [CORVO technology workshop](https://corvo01.com/).
+Developed by [Daniel Cuervo](https://corvo01.com/es/sobre-mi/), through his [CORVO technology workshop](https://corvo01.com/).
 
 [UNION en CORVO (ES)](https://corvo01.com/es/proyectos/union/) ·
 [UNION on CORVO (EN)](https://corvo01.com/en/work/union/)
